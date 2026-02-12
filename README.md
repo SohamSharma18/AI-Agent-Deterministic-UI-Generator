@@ -5,7 +5,7 @@ A sophisticated AI-powered agent that converts natural language intent into work
 +3
 
 🚀 Live Demo
-Deployed App: https://ai-agent-deterministic-ui-generator-qmd2jc57k.vercel.app
+Deployed App: https://ai-agent-deterministic-ui-generator-1vnpdbsqn.vercel.app/
 
 🛠 Architecture Overview
 The application is built with a modern full-stack architecture designed for high-performance AI orchestration:
